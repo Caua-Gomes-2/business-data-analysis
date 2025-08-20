@@ -26,4 +26,4 @@ Sinta-se à vontade para explorar, utilizar e contribuir para este repositório,
 
 ---
 ## **Integrantes**
-- [Thiago Silva](https://www.linkedin.com/in/thiagosilvafarias/)
+- [Cauã Gomes](https://www.linkedin.com/in/cau%C3%A3gomes/)
