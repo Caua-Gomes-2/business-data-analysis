@@ -4,26 +4,112 @@
 
 <h1 align="center">📊 Repositório de Consultas SQL para Analistas de Dados</h1> 
 
-> Este repositório foi cuidadosamente criado para fornecer uma extensa coleção de consultas SQL que visam facilitar o trabalho dos analistas de dados em diversas áreas de uma empresa, incluindo marketing, logística, comercial, financeiro, recursos humanos e muito mais.
+Business Data Analysis – SQL Queries Repository
+Sobre o Projeto
 
----
+Este repositório reúne uma coleção organizada de consultas SQL voltadas para análise de dados de negócio, cobrindo áreas essenciais como Marketing, Financeiro, Recursos Humanos, Logística, Comercial e Operações.
 
-🎯 **Objetivo:**
-O objetivo principal deste repositório é oferecer uma fonte confiável de consultas SQL prontas para uso, permitindo que os analistas de dados economizem tempo e esforço na criação de consultas complexas. As consultas foram elaboradas para abordar uma variedade de cenários comuns enfrentados pelos analistas de dados em seu dia a dia.
+O objetivo é facilitar análises recorrentes, acelerar a extração de insights e apoiar a tomada de decisão baseada em dados, utilizando consultas reutilizáveis e adaptáveis a diferentes contextos empresariais.
 
-💡 **Utilidade:**
-- **Eficiência no Trabalho:** As consultas fornecidas permitem que os analistas de dados executem tarefas de análise de dados de forma mais eficiente, liberando tempo para se concentrarem em análises mais avançadas e estratégicas.
-- **Padronização:** Este repositório promove a padronização das consultas SQL, garantindo consistência e uniformidade nos processos de análise de dados em toda a organização.
-- **Aprendizado e Desenvolvimento:** Além de servir como uma ferramenta prática, este repositório também pode ser uma valiosa fonte de aprendizado para analistas de dados em desenvolvimento, oferecendo exemplos práticos de consultas SQL em diversos contextos empresariais.
+Objetivo
 
-🚀 **Como Usar:**
-Para utilizar este repositório, basta navegar pelos diretórios correspondentes às áreas funcionais desejadas e selecionar a consulta SQL relevante para a sua necessidade. As consultas estão devidamente documentadas e acompanhadas de exemplos para facilitar a compreensão e a aplicação.
+Centralizar consultas SQL utilizadas no dia a dia de um Analista de Dados
 
-🔍 **Contribuições:**
-Estamos abertos a contribuições da comunidade de analistas de dados! Se você tiver consultas SQL úteis que gostaria de compartilhar ou sugestões para melhorias, sinta-se à vontade para enviar um pull request. Juntos, podemos expandir e aprimorar este repositório para beneficiar toda a comunidade de análise de dados.
+Padronizar análises comuns de negócio
 
-Sinta-se à vontade para explorar, utilizar e contribuir para este repositório, e que ele possa ser uma ferramenta valiosa em sua jornada como analista de dados!
+Facilitar a leitura e reutilização de queries
 
----
-## **Integrantes**
-- [Cauã Gomes](https://www.linkedin.com/in/cau%C3%A3gomes/)
+Apoiar análises exploratórias e relatórios operacionais
+
+Servir como portfólio prático de análise de dados com SQL
+
+Estrutura do Repositório
+
+As consultas estão organizadas por área de negócio:
+
+Marketing
+
+Financeiro
+
+Recursos_Humanos
+
+Logistica
+
+Comercial
+
+Operacoes
+
+Cada pasta contém consultas focadas em problemas reais de negócio.
+
+Como Utilizar
+
+Acesse a pasta da área desejada
+
+Escolha a consulta SQL
+
+Ajuste nomes de tabelas e colunas conforme seu banco de dados
+
+Execute a query no seu SGBD
+
+As consultas foram escritas priorizando clareza, organização e reutilização.
+
+Dialeto SQL
+
+As consultas utilizam SQL padrão, compatível com:
+
+MySQL
+
+PostgreSQL
+
+SQL Server (com pequenos ajustes, quando necessário)
+
+Exemplos de Análises Disponíveis
+
+Desempenho de campanhas de marketing
+
+Indicadores financeiros (receita, custos, crescimento)
+
+Métricas de Recursos Humanos (turnover, absenteísmo)
+
+Eficiência logística
+
+Métricas comerciais e operacionais
+
+Análises temporais e agrupamentos estratégicos
+
+Boas Práticas Aplicadas
+
+Uso de JOIN, GROUP BY, HAVING e subqueries
+
+Consultas legíveis e bem organizadas
+
+Comentários explicativos nas queries
+
+Estrutura pensada para fácil manutenção
+
+Evoluções Futuras
+
+Padronização completa em arquivos .sql
+
+Inclusão de CTEs (WITH) em análises avançadas
+
+Documentação individual das consultas principais
+
+Exemplos com dados fictícios
+
+Integração com ferramentas de BI
+
+Autor
+
+Cauã Gomes
+Analista de Dados Júnior
+
+LinkedIn: https://www.linkedin.com/in/cauagomess
+
+Portfólio: https://portifoliocauagomes.netlify.app
+
+GitHub: https://github.com/Caua-Gomes-2
+
+Considerações Finais
+
+Este repositório demonstra práticas reais de análise de dados aplicada ao negócio, servindo como material de estudo e como portfólio profissional em SQL.
