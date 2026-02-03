@@ -4,44 +4,35 @@
 
 <h1 align="center">📊 Repositório de Consultas SQL para Analistas de Dados</h1> 
 
-Business Data Analysis – SQL Queries Repository
-Sobre o Projeto
+# 📊 Business Data Analysis – SQL Queries Repository
 
-Este repositório reúne uma coleção organizada de consultas SQL voltadas para análise de dados de negócio, cobrindo áreas essenciais como Marketing, Financeiro, Recursos Humanos, Logística, Comercial e Operações.
+## 📌 Sobre o Projeto
+Este repositório reúne uma **coleção organizada de consultas SQL voltadas para análise de dados de negócio**, cobrindo áreas essenciais como **Marketing, Financeiro, Recursos Humanos, Logística, Comercial e Operações**.
 
-O objetivo é facilitar análises recorrentes, acelerar a extração de insights e apoiar a tomada de decisão baseada em dados, utilizando consultas reutilizáveis e adaptáveis a diferentes contextos empresariais.
+O objetivo é **facilitar análises recorrentes**, acelerar a extração de insights e apoiar a **tomada de decisão baseada em dados**, utilizando consultas reutilizáveis e adaptáveis a diferentes contextos empresariais.
 
-Objetivo
+---
 
-Centralizar consultas SQL utilizadas no dia a dia de um Analista de Dados
+## 🎯 Objetivo
+- Centralizar consultas SQL utilizadas no dia a dia de um Analista de Dados  
+- Padronizar análises comuns de negócio  
+- Facilitar a leitura e reutilização de queries  
+- Apoiar análises exploratórias e relatórios operacionais  
+- Servir como portfólio prático de análise de dados com SQL  
 
-Padronizar análises comuns de negócio
+---
 
-Facilitar a leitura e reutilização de queries
-
-Apoiar análises exploratórias e relatórios operacionais
-
-Servir como portfólio prático de análise de dados com SQL
-
-Estrutura do Repositório
-
+## 🗂️ Estrutura do Repositório
 As consultas estão organizadas por área de negócio:
 
-Marketing
-
-Financeiro
-
-Recursos_Humanos
-
-Logistica
-
-Comercial
-
-Operacoes
-
-Cada pasta contém consultas focadas em problemas reais de negócio.
-
-Como Utilizar
+```text
+📁 Marketing
+📁 Financeiro
+📁 Recursos_Humanos
+📁 Logistica
+📁 Comercial
+📁 Operacoes
+⚡ Como Utilizar
 
 Acesse a pasta da área desejada
 
@@ -53,7 +44,7 @@ Execute a query no seu SGBD
 
 As consultas foram escritas priorizando clareza, organização e reutilização.
 
-Dialeto SQL
+🧩 Dialeto SQL
 
 As consultas utilizam SQL padrão, compatível com:
 
@@ -63,7 +54,7 @@ PostgreSQL
 
 SQL Server (com pequenos ajustes, quando necessário)
 
-Exemplos de Análises Disponíveis
+🔍 Exemplos de Análises Disponíveis
 
 Desempenho de campanhas de marketing
 
@@ -77,7 +68,7 @@ Métricas comerciais e operacionais
 
 Análises temporais e agrupamentos estratégicos
 
-Boas Práticas Aplicadas
+💡 Boas Práticas Aplicadas
 
 Uso de JOIN, GROUP BY, HAVING e subqueries
 
@@ -87,7 +78,7 @@ Comentários explicativos nas queries
 
 Estrutura pensada para fácil manutenção
 
-Evoluções Futuras
+🚀 Evoluções Futuras
 
 Padronização completa em arquivos .sql
 
@@ -99,17 +90,13 @@ Exemplos com dados fictícios
 
 Integração com ferramentas de BI
 
-Autor
+👤 Autor
 
 Cauã Gomes
 Analista de Dados Júnior
 
-LinkedIn: https://www.linkedin.com/in/cauagomess
+🔗 LinkedIn: https://www.linkedin.com/in/cauagomess
 
-Portfólio: https://portifoliocauagomes.netlify.app
+🔗 Portfólio: https://portifoliocauagomes.netlify.app
 
-GitHub: https://github.com/Caua-Gomes-2
-
-Considerações Finais
-
-Este repositório demonstra práticas reais de análise de dados aplicada ao negócio, servindo como material de estudo e como portfólio profissional em SQL.
+🔗 GitHub: https://github.com/Caua-Gomes-2
