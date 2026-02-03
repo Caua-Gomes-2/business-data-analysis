@@ -32,63 +32,50 @@ As consultas estão organizadas por área de negócio:
 📁 Logistica
 📁 Comercial
 📁 Operacoes
-⚡ Como Utilizar
-
-Acesse a pasta da área desejada
-
-Escolha a consulta SQL
-
-Ajuste nomes de tabelas e colunas conforme seu banco de dados
-
-Execute a query no seu SGBD
+```
+## ⚡ Como Utilizar
+- Acesse a pasta da área desejada  
+- Escolha a consulta SQL  
+- Ajuste nomes de tabelas e colunas conforme seu banco de dados  
+- Execute a query no seu SGBD  
 
 As consultas foram escritas priorizando clareza, organização e reutilização.
 
-🧩 Dialeto SQL
+---
 
+## 🧩 Dialeto SQL
 As consultas utilizam SQL padrão, compatível com:
+- MySQL  
+- PostgreSQL  
+- SQL Server (com pequenos ajustes, quando necessário)
 
-MySQL
+---
 
-PostgreSQL
+## 🔍 Exemplos de Análises Disponíveis
+- Desempenho de campanhas de marketing  
+- Indicadores financeiros (receita, custos, crescimento)  
+- Métricas de Recursos Humanos (turnover, absenteísmo)  
+- Eficiência logística  
+- Métricas comerciais e operacionais  
+- Análises temporais e agrupamentos estratégicos  
 
-SQL Server (com pequenos ajustes, quando necessário)
+---
 
-🔍 Exemplos de Análises Disponíveis
+## 💡 Boas Práticas Aplicadas
+- Uso de JOIN, GROUP BY, HAVING e subqueries  
+- Consultas legíveis e bem organizadas  
+- Comentários explicativos nas queries  
+- Estrutura pensada para fácil manutenção  
 
-Desempenho de campanhas de marketing
+---
 
-Indicadores financeiros (receita, custos, crescimento)
+## 🚀 Evoluções Futuras
+- Padronização completa em arquivos `.sql`  
+- Inclusão de CTEs (WITH) em análises avançadas  
+- Documentação individual das consultas principais  
+- Exemplos com dados fictícios  
+- Integração com ferramentas de BI  
 
-Métricas de Recursos Humanos (turnover, absenteísmo)
-
-Eficiência logística
-
-Métricas comerciais e operacionais
-
-Análises temporais e agrupamentos estratégicos
-
-💡 Boas Práticas Aplicadas
-
-Uso de JOIN, GROUP BY, HAVING e subqueries
-
-Consultas legíveis e bem organizadas
-
-Comentários explicativos nas queries
-
-Estrutura pensada para fácil manutenção
-
-🚀 Evoluções Futuras
-
-Padronização completa em arquivos .sql
-
-Inclusão de CTEs (WITH) em análises avançadas
-
-Documentação individual das consultas principais
-
-Exemplos com dados fictícios
-
-Integração com ferramentas de BI
 
 👤 Autor
 
